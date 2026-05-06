@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabCare - Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body class="auth-body">
+
+    <div class="login-box">
+        <h2>Login</h2>
+
+        <form id="loginForm">
+            <input type="email" id="email" placeholder="Email ID" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <span class="error-message" id="formError"></span>
+            <button type="submit">Login</button>
+        </form>
+
+        <p class="signup-text">
+            Don't have an account? <a href="signup.html">Sign up</a>
+        </p>
+
+        <div class="login-divider">
+            <span>or login with</span>
+        </div>
+
+        <div class="social-login">
+            <a href="404.html" class="social-btn google">
+                <span>Google</span>
+            </a>
+            <a href="404.html" class="social-btn github">
+                <span>GitHub</span>
+            </a>
+        </div>
+
+        <!-- Back Button at Bottom -->
+        <a href="index.html" class="btn-back-bottom">← Back to Home</a>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth.js"></script>
+    <script src="auth.js"></script>
+    <script src="login.js"></script>
+
+</body>
+</html>
